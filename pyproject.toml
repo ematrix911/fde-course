@@ -1,0 +1,24 @@
+[project]
+name = "fde-course"
+version = "0.1.0"
+description = "FDE Full Course, Episode 1: first LLM call, tiny AI service, secret safety, challenges"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.167.0",
+    "google-genai>=3.9.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[project.scripts]
+fde-course = "fde_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "detect-secrets>=1.5.0",
+    "pytest>=9.2.0",
+]
